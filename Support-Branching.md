@@ -30,3 +30,5 @@
         git add package.json package-lock.json
         git commit -m 'Use maxmedia enduro_admin fork'
         git push
+
+7. Apply needed [[Branch Additions]] and push.
