@@ -16,6 +16,10 @@ To setup [NPM links](https://docs.npmjs.com/cli/link) for both `Enduro` and `end
 
         npm link enduro_admin
 
-4. **NPM install.**  From both your local `Enduro` and `enduro_admin` checkouts, run:
+4. **NPM install `Enduro`.**  From your local `Enduro` checkout, run:
+
+        npm install
+
+5. **NPM install `enduro_admin`.**  From your local `enduro_admin` checkout, run:
 
         npm install
