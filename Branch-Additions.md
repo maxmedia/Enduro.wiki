@@ -1,4 +1,6 @@
-## v1.4.45.mxm
+## v1.4.45.mxm.1
+
+*supersedes v1.4.45.mxm*
 
 1. [maxmedia/v1.4.45-missing-changes](https://github.com/maxmedia/Enduro/tree/v1.4.45-missing-changes)
 2. [tekwiz/fix/page-folder-name](https://github.com/tekwiz/Enduro/tree/fix/page-folder-name)
